@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111b55" />
+  <meta name="description" content="PT. Andrian Jaya Abadi — Perusahaan Jasa Keselamatan dan Kesehatan Kerja (PJK3). Profesional, terpercaya, dan berorientasi pada budaya kerja aman." />
+  <title>PT. Andrian Jaya Abadi | Jasa K3 Profesional</title>
+  <link rel="icon" href="assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { navy:'#111b55', bluebrand:'#1675b9', orangebrand:'#f59a23', ink:'#17213e' }, boxShadow: { soft:'0 20px 60px rgba(17,27,85,.12)' } } } }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{scroll-behavior:smooth} body{font-family:'DM Sans',sans-serif;color:#17213e} h1,h2,h3,.brand{font-family:'Manrope',sans-serif}
+    .hero-bg{background:radial-gradient(circle at 80% 15%,rgba(35,137,197,.38),transparent 30%),radial-gradient(circle at 8% 90%,rgba(245,154,35,.2),transparent 28%),linear-gradient(125deg,#101747 0%,#14296d 54%,#0876a8 100%)}
+    .gradient-text{background:linear-gradient(90deg,#1675b9,#f59a23);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .glass{background:rgba(255,255,255,.09);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16)}
+    .nav-link{transition:.2s}.nav-link:hover{color:#f59a23}.doc-card img{transition:transform .35s}.doc-card:hover img{transform:scale(1.035)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.show{opacity:1;transform:none}
+    .modal{display:none}.modal.open{display:flex}
+  </style>
+</head>
+<body class="bg-slate-50">
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-white/90 backdrop-blur-xl border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 h-[76px] flex items-center justify-between">
+      <a href="#beranda" class="flex items-center gap-3 min-w-0">
+        <span class="w-11 h-11 rounded-xl bg-white shadow-sm border border-slate-100 flex items-center justify-center overflow-hidden"><img src="assets/logo.png" class="w-10 h-10 object-contain" alt="Logo PT Andrian Jaya Abadi"></span>
+        <span class="min-w-0"><b class="brand block text-navy text-sm sm:text-base leading-tight">PT. ANDRIAN JAYA ABADI</b><small class="text-slate-500 text-[10px] sm:text-xs tracking-wide">JASA KESELAMATAN & KESEHATAN KERJA</small></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a class="nav-link" href="#tentang">Tentang</a>
+        <a class="nav-link" href="#layanan">Kompetensi</a>
+        <a class="nav-link" href="index.php#rekanan">Rekanan</a>
+        <a class="nav-link" href="berita.php">Berita</a>
+        <a class="nav-link" href="index.php#galeri">Galeri</a>
+        <a class="nav-link" href="#dokumen">Dokumen</a>
+        <a class="nav-link" href="index.php#sertifikat">Sertifikat</a>
+        <a class="nav-link" href="#kontak">Kontak</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="admin/index.php" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-slate-200 text-xs font-bold text-navy hover:bg-slate-100 transition" title="Menu Admin Panel">
+          <span>🔐</span> Admin Panel
+        </a>
+        <a href="https://wa.me/6285920109443" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-bluebrand to-navy text-white px-5 py-3 text-sm font-bold shadow-lg shadow-blue-900/15 hover:-translate-y-0.5 transition">Hubungi Kami <span>↗</span></a>
+        <button id="menuBtn" class="lg:hidden p-2 text-navy text-2xl" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="hidden lg:hidden px-5 pb-5 bg-white border-t border-slate-100">
+      <div class="grid grid-cols-2 gap-3 pt-4 text-sm font-semibold text-slate-700">
+        <a href="#tentang">Tentang</a>
+        <a href="#layanan">Kompetensi</a>
+        <a href="index.php#rekanan">Rekanan</a>
+        <a href="berita.php">Berita</a>
+        <a href="index.php#galeri">Galeri</a>
+        <a href="#dokumen">Dokumen</a>
+        <a href="index.php#sertifikat">Sertifikat</a>
+        <a href="#kontak">Kontak</a>
+        <a href="admin/index.php" class="text-orangebrand font-bold col-span-2">🔐 Buka Menu Admin Panel</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="beranda" class="hero-bg relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-32 text-white">
+      <div class="absolute -right-24 top-24 w-96 h-96 rounded-full border border-white/10"></div><div class="absolute -right-8 top-40 w-64 h-64 rounded-full border border-white/10"></div>
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[1.08fr_.92fr] gap-14 items-center relative z-10">
+        <div class="reveal">
+          <div class="inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-xs sm:text-sm font-semibold text-blue-100 mb-7"><span class="w-2 h-2 rounded-full bg-orangebrand"></span> Mitra Keselamatan dan Kesehatan Kerja</div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight">Membangun Budaya Kerja <span class="text-orange-300">Aman, Sehat,</span> dan Produktif.</h1>
+          <p class="mt-6 text-blue-100/90 text-base sm:text-lg leading-8 max-w-2xl">PT. Andrian Jaya Abadi hadir sebagai mitra strategis perusahaan dalam penerapan Keselamatan dan Kesehatan Kerja (K3) yang profesional dan berkelanjutan.</p>
+          <div class="mt-9 flex flex-wrap gap-3"><a href="#layanan" class="rounded-full bg-orangebrand hover:bg-orange-400 text-navy font-extrabold px-7 py-4 shadow-xl shadow-orange-950/20 transition">Jelajahi Kompetensi <span class="ml-2">→</span></a><a href="#tentang" class="rounded-full glass hover:bg-white/15 px-7 py-4 font-bold transition">Profil Perusahaan</a></div>
+          <div class="mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm text-blue-100"><span class="flex items-center gap-2"><b class="text-orange-300">✓</b> Profesional</span><span class="flex items-center gap-2"><b class="text-orange-300">✓</b> Safety First</span><span class="flex items-center gap-2"><b class="text-orange-300">✓</b> Berorientasi mutu</span></div>
+        </div>
+        <div class="relative reveal">
+          <div class="absolute -inset-5 rounded-[2.5rem] bg-gradient-to-br from-orange-400/25 to-sky-300/20 blur-2xl"></div>
+          <div class="relative rounded-[2rem] bg-white p-3 shadow-2xl shadow-black/25 rotate-[1deg]">
+            <img src="assets/page-01.jpg" alt="Sampul company profile PT Andrian Jaya Abadi" class="rounded-[1.45rem] w-full max-h-[570px] object-cover object-top">
+            <div class="absolute -left-7 bottom-12 rounded-2xl bg-white text-navy shadow-xl p-4 sm:p-5 max-w-[220px]"><div class="text-xs text-slate-500 font-semibold">Berdiri sejak</div><div class="text-2xl font-extrabold mt-1">25 Feb 2021</div><div class="text-xs text-slate-500 mt-1">Perusahaan Jasa K3</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-0 inset-x-0 h-8 bg-gradient-to-r from-orangebrand via-orange-300 to-bluebrand" style="clip-path:polygon(0 65%,100% 0,100% 100%,0 100%)"></div>
+    </section>
+
+    <!-- Intro strip -->
+    <section class="relative -mt-1 bg-white">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-8 grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="flex gap-3 items-center"><span class="w-11 h-11 rounded-xl bg-blue-50 text-bluebrand grid place-items-center text-xl">◈</span><div><b class="block text-navy">PJK3</b><small class="text-slate-500">Bidang layanan</small></div></div>
+        <div class="flex gap-3 items-center"><span class="w-11 h-11 rounded-xl bg-orange-50 text-orange-500 grid place-items-center text-xl">◎</span><div><b class="block text-navy">Safety First</b><small class="text-slate-500">Nilai utama</small></div></div>
+        <div class="flex gap-3 items-center"><span class="w-11 h-11 rounded-xl bg-cyan-50 text-cyan-600 grid place-items-center text-xl">♧</span><div><b class="block text-navy">Cilegon</b><small class="text-slate-500">Banten, Indonesia</small></div></div>
+        <div class="flex gap-3 items-center"><span class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-600 grid place-items-center text-xl">✓</span><div><b class="block text-navy">Kompeten</b><small class="text-slate-500">Tenaga profesional</small></div></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="tentang" class="py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal relative"><div class="absolute -left-5 -top-5 w-28 h-28 rounded-3xl bg-orange-100"></div><img src="assets/page-01.jpg" alt="Kegiatan perusahaan pada sampul profil" class="relative rounded-[2rem] shadow-soft w-full max-h-[580px] object-cover object-bottom"><div class="absolute -bottom-6 right-5 sm:right-10 bg-white rounded-2xl p-5 shadow-soft"><div class="text-3xl font-extrabold text-navy">2021</div><div class="text-xs text-slate-500 mt-1">Tahun didirikan</div></div></div>
+        <div class="reveal"><span class="text-bluebrand font-extrabold tracking-[.18em] text-xs uppercase">Tentang Perusahaan</span><h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-navy leading-tight">Mitra strategis untuk <span class="gradient-text">keselamatan kerja.</span></h2>
+          <p class="mt-6 text-slate-600 leading-8">PT. Andrian Jaya Abadi merupakan perusahaan yang bergerak di bidang Perusahaan Jasa Keselamatan dan Kesehatan Kerja (PJK3) yang didirikan pada 25 Februari 2021. Perusahaan hadir sebagai mitra strategis bagi berbagai sektor industri dalam mewujudkan lingkungan kerja yang aman, sehat, produktif, dan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.</p>
+          <p class="mt-4 text-slate-600 leading-8">Dengan dukungan tenaga profesional yang kompeten dan berpengalaman di bidang K3, perusahaan berkomitmen memberikan layanan berkualitas tinggi yang berorientasi pada peningkatan budaya keselamatan kerja serta perlindungan terhadap tenaga kerja dan aset perusahaan.</p>
+          <p class="mt-4 text-slate-600 leading-8">Seiring meningkatnya kebutuhan dunia usaha terhadap penerapan sistem K3 yang efektif, PT. Andrian Jaya Abadi terus mengembangkan kapasitas layanan dan kompetensi sumber daya manusia.</p>
+          <a href="company-profile-pt-andrian-jaya-abadi.pdf" target="_blank" class="inline-flex mt-7 items-center gap-3 text-bluebrand font-extrabold hover:text-orange-500">Baca company profile lengkap <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competencies -->
+    <section id="layanan" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center reveal"><span class="text-bluebrand font-extrabold tracking-[.18em] text-xs uppercase">Kompetensi & Bidang Keahlian</span><h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-navy">Fokus pada <span class="gradient-text">keselamatan.</span></h2><p class="mt-4 text-slate-500 leading-7">Kompetensi personel yang tercantum dalam company profile PT. Andrian Jaya Abadi.</p></div>
+        <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="reveal rounded-3xl p-7 bg-gradient-to-br from-[#101747] to-[#1e4f91] text-white shadow-soft"><div class="w-12 h-12 rounded-2xl bg-white/10 grid place-items-center text-2xl">⚙</div><h3 class="mt-6 text-xl font-extrabold">AK3 Pesawat Tenaga & Produksi</h3><p class="mt-3 text-blue-100 text-sm leading-6">Kompetensi Ahli K3 bidang Pesawat Tenaga dan Produksi (AK3 PTP).</p></article>
+          <article class="reveal rounded-3xl p-7 bg-slate-50 border border-slate-100 hover:shadow-soft transition"><div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-600 grid place-items-center text-2xl">↕</div><h3 class="mt-6 text-xl font-extrabold text-navy">AK3 Elevator & Eskalator</h3><p class="mt-3 text-slate-500 text-sm leading-6">Kompetensi Ahli K3 bidang elevator dan eskalator.</p></article>
+          <article class="reveal rounded-3xl p-7 bg-slate-50 border border-slate-100 hover:shadow-soft transition"><div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 grid place-items-center text-2xl">✦</div><h3 class="mt-6 text-xl font-extrabold text-navy">AK3 Umum</h3><p class="mt-3 text-slate-500 text-sm leading-6">Kompetensi Ahli K3 Umum yang tercantum pada dokumen sertifikasi.</p></article>
+          <article class="reveal rounded-3xl p-7 bg-slate-50 border border-slate-100 hover:shadow-soft transition"><div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-700 grid place-items-center text-2xl">ϟ</div><h3 class="mt-6 text-xl font-extrabold text-navy">K3 Kelistrikan</h3><p class="mt-3 text-slate-500 text-sm leading-6">Kompetensi AK3 Listrik dan teknisi listrik.</p></article>
+          <article class="reveal rounded-3xl p-7 bg-slate-50 border border-slate-100 hover:shadow-soft transition"><div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 grid place-items-center text-2xl">⌕</div><h3 class="mt-6 text-xl font-extrabold text-navy">NDT</h3><p class="mt-3 text-slate-500 text-sm leading-6">Kompetensi Non-Destructive Testing (NDT) sebagaimana tercantum dalam profil.</p></article>
+          <article class="reveal rounded-3xl p-7 bg-slate-50 border border-slate-100 hover:shadow-soft transition"><div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-700 grid place-items-center text-2xl">▤</div><h3 class="mt-6 text-xl font-extrabold text-navy">Pelatihan & Pendampingan</h3><p class="mt-3 text-slate-500 text-sm leading-6">Pengembangan kompetensi SDM melalui pelatihan, sertifikasi, dan pendampingan di bidang K3.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section id="visi-misi" class="py-24 hero-bg text-white relative overflow-hidden"><div class="max-w-7xl mx-auto px-5 lg:px-8 relative z-10"><div class="text-center reveal"><span class="text-orange-300 font-extrabold tracking-[.18em] text-xs uppercase">Arah & Tujuan</span><h2 class="mt-4 text-3xl sm:text-4xl font-extrabold">Visi dan Misi Perusahaan</h2></div>
+      <div class="mt-12 grid lg:grid-cols-[.8fr_1.2fr] gap-6"><div class="reveal rounded-[2rem] p-8 sm:p-10 bg-gradient-to-br from-orange-400 to-orange-200 text-navy shadow-xl"><div class="text-4xl">◎</div><h3 class="mt-6 text-2xl font-extrabold">Visi</h3><p class="mt-4 leading-8 font-semibold">Menjadi perusahaan jasa keselamatan dan kesehatan kerja (PJK3) yang profesional, terpercaya, dan berdaya saing nasional dalam mewujudkan budaya kerja yang aman, sehat, produktif, dan berkelanjutan.</p></div>
+        <div class="reveal rounded-[2rem] p-8 sm:p-10 glass"><div class="text-4xl text-orange-300">✦</div><h3 class="mt-6 text-2xl font-extrabold">Misi</h3><ol class="mt-5 space-y-4 text-blue-50 leading-7"><li class="flex gap-4"><b class="text-orange-300">01</b><span>Memberikan layanan jasa K3 yang berkualitas, profesional, dan sesuai dengan standar serta regulasi yang berlaku.</span></li><li class="flex gap-4"><b class="text-orange-300">02</b><span>Membantu perusahaan meningkatkan penerapan sistem manajemen K3 secara efektif dan berkelanjutan.</span></li><li class="flex gap-4"><b class="text-orange-300">03</b><span>Mengembangkan kompetensi sumber daya manusia melalui pelatihan, sertifikasi, dan pendampingan di bidang K3.</span></li><li class="flex gap-4"><b class="text-orange-300">04</b><span>Membangun kemitraan jangka panjang berdasarkan integritas, kepercayaan, dan kepuasan layanan.</span></li><li class="flex gap-4"><b class="text-orange-300">05</b><span>Berkontribusi menciptakan lingkungan kerja yang aman, sehat, dan produktif untuk mendukung pertumbuhan industri.</span></li></ol></div>
+      </div>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-5 gap-3"> <div class="glass rounded-2xl p-5"><b class="text-orange-300">Integrity</b><p class="mt-2 text-xs text-blue-100 leading-5">Kejujuran, etika, dan profesionalisme.</p></div><div class="glass rounded-2xl p-5"><b class="text-orange-300">Safety First</b><p class="mt-2 text-xs text-blue-100 leading-5">K3 sebagai prioritas utama.</p></div><div class="glass rounded-2xl p-5"><b class="text-orange-300">Excellence</b><p class="mt-2 text-xs text-blue-100 leading-5">Kualitas dan kompetensi berkelanjutan.</p></div><div class="glass rounded-2xl p-5"><b class="text-orange-300">Responsibility</b><p class="mt-2 text-xs text-blue-100 leading-5">Bertanggung jawab kepada pemangku kepentingan.</p></div><div class="glass rounded-2xl p-5"><b class="text-orange-300">Collaboration</b><p class="mt-2 text-xs text-blue-100 leading-5">Kerja sama yang harmonis.</p></div></div>
+    </div></section>
+
+    <!-- Team -->
+    <section id="tim" class="py-24 bg-slate-50"><div class="max-w-7xl mx-auto px-5 lg:px-8"><div class="text-center reveal"><span class="text-bluebrand font-extrabold tracking-[.18em] text-xs uppercase">Sumber Daya Manusia</span><h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-navy">Struktur Organisasi</h2><p class="mt-4 text-slate-500">Nama dan jabatan mengikuti company profile perusahaan.</p></div>
+      <div class="mt-12 max-w-4xl mx-auto"><div class="mx-auto max-w-sm rounded-2xl bg-gradient-to-r from-navy to-bluebrand p-6 text-center text-white shadow-soft"><div class="text-xs uppercase tracking-widest text-blue-100">Direktur</div><b class="block mt-2 text-xl">Noldi Andrian, S.Kom</b></div><div class="h-8 w-px bg-blue-200 mx-auto"></div><div class="mx-auto max-w-sm rounded-2xl bg-white border border-slate-100 p-5 text-center shadow-sm"><div class="text-xs uppercase tracking-widest text-bluebrand">Manager HRD</div><b class="block mt-2 text-lg text-navy">Dina Septia Rizki, SE</b></div><div class="h-8 w-px bg-blue-200 mx-auto"></div><div class="h-px bg-blue-200 max-w-5xl mx-auto"></div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-0"> <div class="rounded-2xl bg-white p-5 border border-slate-100 shadow-sm text-center"><b class="text-navy">Noldi Andrian, S.Kom</b><p class="text-sm text-bluebrand mt-1">AK3 PTP</p></div><div class="rounded-2xl bg-white p-5 border border-slate-100 shadow-sm text-center"><b class="text-navy">Sucipto, ST</b><p class="text-sm text-bluebrand mt-1">AK3 PAPA</p></div><div class="rounded-2xl bg-white p-5 border border-slate-100 shadow-sm text-center"><b class="text-navy">Ferry Kurniawan, Amd</b><p class="text-sm text-bluebrand mt-1">AK3 Elevator & Eskalator</p></div><div class="rounded-2xl bg-white p-5 border border-slate-100 shadow-sm text-center"><b class="text-navy">Ofi Sofiudin, ST</b><p class="text-sm text-bluebrand mt-1">AK3 Listrik</p></div><div class="rounded-2xl bg-white p-5 border border-slate-100 shadow-sm text-center"><b class="text-navy">Fikar Ardiansyah</b><p class="text-sm text-bluebrand mt-1">NDT</p></div><div class="rounded-2xl bg-white p-5 border border-slate-100 shadow-sm text-center"><b class="text-navy">Diky Prayogo</b><p class="text-sm text-bluebrand mt-1">Teknisi Listrik</p></div></div>
+      </div></div></section>
+
+    <!-- Documents -->
+    <section id="dokumen" class="py-24 bg-white"><div class="max-w-7xl mx-auto px-5 lg:px-8"><div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal"><div><span class="text-bluebrand font-extrabold tracking-[.18em] text-xs uppercase">Legalitas & Sertifikasi</span><h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-navy">Dokumen perusahaan</h2><p class="mt-4 text-slate-500 max-w-2xl leading-7">Pratinjau dokumen scan yang disertakan dalam company profile. Klik gambar untuk memperbesar.</p></div><a href="company-profile-pt-andrian-jaya-abadi.pdf" target="_blank" class="inline-flex shrink-0 rounded-full bg-navy text-white px-6 py-3 font-bold hover:bg-bluebrand transition">Buka PDF lengkap ↗</a></div>
+      <div class="mt-9 flex flex-wrap gap-2" id="filters"><button data-filter="all" class="filter-btn active rounded-full px-5 py-2.5 text-sm font-bold bg-navy text-white">Semua dokumen</button><button data-filter="legal" class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold bg-slate-100 text-slate-600">Legalitas</button><button data-filter="company" class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold bg-slate-100 text-slate-600">Administrasi</button><button data-filter="certificate" class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold bg-slate-100 text-slate-600">Sertifikat & Kompetensi</button></div>
+      <div id="docGrid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      <p class="mt-6 text-xs text-slate-400">Catatan: gambar merupakan pratinjau halaman dari dokumen PDF yang diberikan. Untuk membaca detail dan memeriksa keutuhan dokumen, buka PDF company profile asli.</p>
+    </div></section>
+
+    <!-- Contact -->
+    <section id="kontak" class="py-24 bg-slate-50"><div class="max-w-7xl mx-auto px-5 lg:px-8"><div class="rounded-[2rem] overflow-hidden shadow-soft grid lg:grid-cols-[.9fr_1.1fr]"><div class="hero-bg text-white p-8 sm:p-12"><span class="text-orange-300 text-xs font-extrabold tracking-[.18em] uppercase">Hubungi Kami</span><h2 class="mt-4 text-3xl sm:text-4xl font-extrabold leading-tight">Mari wujudkan lingkungan kerja yang lebih aman.</h2><p class="mt-5 text-blue-100 leading-7">Silakan hubungi PT. Andrian Jaya Abadi untuk informasi lebih lanjut mengenai perusahaan dan kompetensi K3.</p><div class="mt-9 space-y-5"><a href="tel:+6285920109443" class="flex gap-4 items-center group"><span class="w-12 h-12 rounded-xl glass grid place-items-center text-xl">☎</span><span><small class="block text-blue-200">Telepon / WhatsApp</small><b class="group-hover:text-orange-300">+62 859-2010-9443</b></span></a><a href="mailto:pt.andrianjayaabadi@gmail.com" class="flex gap-4 items-center group"><span class="w-12 h-12 rounded-xl glass grid place-items-center text-xl">✉</span><span><small class="block text-blue-200">Email</small><b class="group-hover:text-orange-300 break-all">pt.andrianjayaabadi@gmail.com</b></span></a></div><a href="https://wa.me/6285920109443?text=Halo%20PT.%20Andrian%20Jaya%20Abadi,%20saya%20ingin%20bertanya%20mengenai%20layanan%20K3." target="_blank" rel="noopener" class="inline-flex mt-9 rounded-full bg-[#20c875] hover:bg-[#17b968] text-white px-6 py-4 font-extrabold transition shadow-lg">Chat WhatsApp langsung ↗</a></div>
+        <div class="bg-white p-8 sm:p-12"><h3 class="text-2xl font-extrabold text-navy">Alamat kantor</h3><div class="mt-7 space-y-7"><div><div class="flex items-center gap-2 text-bluebrand font-extrabold"><span>⌖</span> Kantor Pusat</div><p class="mt-2 text-slate-600 leading-7">Link Bebulak Timur RT. 01 RW. 11, Kebon Dalem, Purwakarta, Cilegon, Banten.</p><a class="inline-flex mt-2 text-sm font-bold text-bluebrand hover:text-orange-500" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Link+Bebulak+Timur+Kebon+Dalem+Purwakarta+Cilegon+Banten">Lihat petunjuk lokasi ↗</a></div><div class="border-t border-slate-100 pt-6"><div class="flex items-center gap-2 text-bluebrand font-extrabold"><span>⌖</span> Kantor Cabang</div><p class="mt-2 text-slate-600 leading-7">Perumahan Chrysant Resinden Blok A14 No. 6 & No. 28, RT. 002 RW. 007, Sukmajaya, Jombang, Cilegon, Banten.</p><a class="inline-flex mt-2 text-sm font-bold text-bluebrand hover:text-orange-500" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Perumahan+Chrysant+Resinden+Sukmajaya+Jombang+Cilegon+Banten">Lihat petunjuk lokasi ↗</a></div></div><div class="mt-8 rounded-2xl bg-gradient-to-r from-blue-50 to-orange-50 p-5"><b class="text-navy">PT. Andrian Jaya Abadi</b><p class="text-sm text-slate-500 mt-1">Perusahaan Jasa Keselamatan dan Kesehatan Kerja (PJK3)</p></div></div>
+      </div></div></section>
+  </main>
+
+  <footer class="bg-[#0d143d] text-white"><div class="max-w-7xl mx-auto px-5 lg:px-8 py-10 flex flex-col md:flex-row gap-6 justify-between items-center"><div class="flex items-center gap-3"><img src="assets/logo.png" class="w-12 h-12 rounded-xl bg-white p-1 object-contain" alt="Logo"><div><b class="brand">PT. ANDRIAN JAYA ABADI</b><p class="text-xs text-blue-200 mt-1">Jasa Keselamatan dan Kesehatan Kerja</p></div></div><div class="text-sm text-blue-200 text-center md:text-right">© <span id="year"></span> PT. Andrian Jaya Abadi. Seluruh hak cipta dilindungi.</div></div></footer>
+
+  <a href="https://wa.me/6285920109443" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full bg-[#20c875] text-white shadow-xl grid place-items-center text-2xl hover:scale-110 transition">◉</a>
+
+  <!-- Document preview modal -->
+  <div id="imageModal" class="modal fixed inset-0 z-50 bg-slate-950/90 items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Pratinjau dokumen"><button id="closeModal" class="absolute top-5 right-5 text-white text-4xl" aria-label="Tutup">×</button><div class="max-w-4xl max-h-full flex flex-col items-center"><img id="modalImage" src="" alt="Pratinjau dokumen" class="max-h-[82vh] max-w-full object-contain rounded-lg shadow-2xl"><p id="modalCaption" class="text-white text-sm mt-4 text-center"></p></div></div>
+
+  <script>
+    const documents = [
+      {page:6,title:'Akta Pendirian, SIUP & Kemenkumham',category:'legal',tag:'Legalitas'},
+      {page:7,title:'Nomor Induk Berusaha (NIB)',category:'legal',tag:'Legalitas'},
+      {page:8,title:'Nomor Induk Berusaha (NIB)',category:'legal',tag:'Legalitas'},
+      {page:9,title:'Nomor Induk Berusaha (NIB)',category:'legal',tag:'Legalitas'},
+      {page:10,title:'NIB & WLKP',category:'company',tag:'Administrasi'},
+      {page:11,title:'Wajib Lapor Ketenagakerjaan (WLKP)',category:'company',tag:'Administrasi'},
+      {page:12,title:'Wajib Lapor Ketenagakerjaan (WLKP)',category:'company',tag:'Administrasi'},
+      {page:13,title:'Surat Terdaftar, Pengukuhan PKP & NPWP',category:'legal',tag:'Legalitas'},
+      {page:14,title:'Sertifikat BPJS Ketenagakerjaan & Kesehatan',category:'company',tag:'Administrasi'},
+      {page:15,title:'Sertifikat AK3 Pesawat Tenaga & Produksi',category:'certificate',tag:'Sertifikasi'},
+      {page:16,title:'Sertifikat AK3 Elevator & Eskalator',category:'certificate',tag:'Sertifikasi'},
+      {page:17,title:'Sertifikat AK3 Umum',category:'certificate',tag:'Sertifikasi'},
+      {page:18,title:'Sertifikat AK3 Umum',category:'certificate',tag:'Sertifikasi'},
+      {page:19,title:'Dokumen Kompetensi NDT',category:'certificate',tag:'Sertifikasi'},
+      {page:20,title:'Sertifikat Teknisi Listrik & Pelatihan AK3 Listrik',category:'certificate',tag:'Sertifikasi'},
+      {page:21,title:'Sertifikat Pelatihan AK3 PAPA & CSMS',category:'certificate',tag:'Sertifikasi'}
+    ];
+    const grid = document.getElementById('docGrid');
+    function renderDocs(filter='all') {
+      grid.innerHTML = documents.filter(d=>filter==='all'||d.category===filter).map(d=>`
+        <button class="doc-card group text-left rounded-2xl overflow-hidden bg-white border border-slate-100 shadow-sm hover:shadow-soft transition" data-page="${d.page}" data-title="${d.title}">
+          <div class="relative h-64 bg-slate-100 overflow-hidden"><img loading="lazy" src="assets/page-${String(d.page).padStart(2,'0')}.jpg" alt="${d.title}" class="w-full h-full object-cover object-top"><span class="absolute top-3 left-3 rounded-full bg-white/95 px-3 py-1 text-[10px] font-extrabold tracking-wide text-bluebrand">${d.tag}</span><span class="absolute bottom-3 right-3 rounded-full bg-navy/90 text-white text-xs px-3 py-1">Hal. ${d.page}</span></div>
+          <div class="p-4"><b class="block text-sm text-navy leading-6">${d.title}</b><span class="mt-2 inline-flex items-center gap-2 text-xs font-bold text-bluebrand">Perbesar dokumen <span>↗</span></span></div>
+        </button>`).join('');
+      grid.querySelectorAll('.doc-card').forEach(card=>card.addEventListener('click',()=>openDoc(card.dataset.page,card.dataset.title)));
+    }
+    function openDoc(page,title){document.getElementById('modalImage').src=`assets/page-${String(page).padStart(2,'0')}.jpg`;document.getElementById('modalCaption').textContent=title;document.getElementById('imageModal').classList.add('open');document.body.style.overflow='hidden'}
+    function closeDoc(){document.getElementById('imageModal').classList.remove('open');document.body.style.overflow=''}
+    document.getElementById('closeModal').addEventListener('click',closeDoc);document.getElementById('imageModal').addEventListener('click',e=>{if(e.target.id==='imageModal')closeDoc()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDoc()});
+    document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(b=>{b.classList.remove('bg-navy','text-white');b.classList.add('bg-slate-100','text-slate-600')});btn.classList.add('bg-navy','text-white');btn.classList.remove('bg-slate-100','text-slate-600');renderDocs(btn.dataset.filter)}));
+    document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+    document.querySelectorAll('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('hidden')));
+    document.getElementById('year').textContent=new Date().getFullYear();renderDocs();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
